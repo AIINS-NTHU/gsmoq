@@ -763,3 +763,4 @@ a:focus {
 .figure-medium { width: 100%; max-width: 800px; }
 .figure-legend { width: 100%; max-width: 640px; }
 .figure-next { margin-top: 3rem; }
+.teaser video.teaser-map { max-width: 640px; margin: 3rem auto 0; }
